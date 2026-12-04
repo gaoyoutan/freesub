@@ -20,13 +20,18 @@ proxies:
       Host: 5.23.53.44
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 212.41.28.104
+  server: 5.23.53.44
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: akzvjfpucditncujua.fcloudservices.site
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
