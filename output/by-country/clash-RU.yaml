@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 80.66.79.158
+  server: 45.15.179.54
   port: 443
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-  servername: 90ac46t.msk1.safetunn.shop
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
