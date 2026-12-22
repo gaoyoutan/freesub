@@ -5,21 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vmess
-  server: 104.18.37.116
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: ws.holograms.media
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ws.holograms.media
 proxy-groups:
 - name: PROXIES
   type: select
